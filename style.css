@@ -311,4 +311,17 @@ footer a:hover {
     footer {
         padding: 1.5rem 0;
     }
+
+    /* Footer linkleri mobilde satır kırılımı ve taşma önleme */
+    footer p {
+        font-size: 0; /* aradaki '|' metinlerini görünmez yap */
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    footer p a {
+        display: inline-block;
+        margin: 6px 0;
+        font-size: 1rem; /* linkleri normal boyutta tut */
+    }
 } 
